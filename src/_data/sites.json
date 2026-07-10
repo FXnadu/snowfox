@@ -1,0 +1,78 @@
+[
+  {
+    "category": "AI 工具",
+    "icon": "🤖",
+    "links": [
+      { "name": "ChatGPT", "url": "https://chatgpt.com" },
+      { "name": "Claude", "url": "https://claude.ai" },
+      { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
+      { "name": "Gemini", "url": "https://gemini.google.com" },
+      { "name": "Perplexity", "url": "https://www.perplexity.ai" },
+      { "name": "Midjourney", "url": "https://www.midjourney.com" }
+    ]
+  },
+  {
+    "category": "开发社区",
+    "icon": "💻",
+    "links": [
+      { "name": "GitHub", "url": "https://github.com" },
+      { "name": "掘金", "url": "https://juejin.cn" },
+      { "name": "V2EX", "url": "https://www.v2ex.com" },
+      { "name": "Stack Overflow", "url": "https://stackoverflow.com" },
+      { "name": "Hacker News", "url": "https://news.ycombinator.com" },
+      { "name": "Product Hunt", "url": "https://www.producthunt.com" }
+    ]
+  },
+  {
+    "category": "技术文档",
+    "icon": "📚",
+    "links": [
+      { "name": "MDN", "url": "https://developer.mozilla.org" },
+      { "name": "npm", "url": "https://www.npmjs.com" },
+      { "name": "Can I Use", "url": "https://caniuse.com" },
+      { "name": "DevDocs", "url": "https://devdocs.io" },
+      { "name": "Roadmap.sh", "url": "https://roadmap.sh" }
+    ]
+  },
+  {
+    "category": "设计创意",
+    "icon": "🎨",
+    "links": [
+      { "name": "Dribbble", "url": "https://dribbble.com" },
+      { "name": "Figma", "url": "https://www.figma.com" },
+      { "name": "Behance", "url": "https://www.behance.net" },
+      { "name": "Awwwards", "url": "https://www.awwwards.com" }
+    ]
+  },
+  {
+    "category": "视频娱乐",
+    "icon": "🎬",
+    "links": [
+      { "name": "Bilibili", "url": "https://www.bilibili.com" },
+      { "name": "YouTube", "url": "https://www.youtube.com" },
+      { "name": "Netflix", "url": "https://www.netflix.com" },
+      { "name": "Twitch", "url": "https://www.twitch.tv" }
+    ]
+  },
+  {
+    "category": "社交资讯",
+    "icon": "🌐",
+    "links": [
+      { "name": "知乎", "url": "https://www.zhihu.com" },
+      { "name": "豆瓣", "url": "https://www.douban.com" },
+      { "name": "Reddit", "url": "https://www.reddit.com" },
+      { "name": "Twitter / X", "url": "https://x.com" },
+      { "name": "Wikipedia", "url": "https://en.wikipedia.org" }
+    ]
+  },
+  {
+    "category": "实用工具",
+    "icon": "🛠️",
+    "links": [
+      { "name": "Google", "url": "https://www.google.com" },
+      { "name": "Google Drive", "url": "https://drive.google.com" },
+      { "name": "Notion", "url": "https://www.notion.so" },
+      { "name": "Excalidraw", "url": "https://excalidraw.com" }
+    ]
+  }
+]
