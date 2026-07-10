@@ -227,7 +227,7 @@
       currentPage = page;
       cards.forEach(function (card, i) {
         const pageIndex = Math.floor(i / PER_PAGE);
-        card.style.display = pageIndex === page ? "" : "none";
+        card.classList.toggle("hidden", pageIndex !== page);
       });
       const dots = pagination.querySelectorAll(".pagination-dot");
       dots.forEach(function (dot, i) {
