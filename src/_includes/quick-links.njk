@@ -2,8 +2,8 @@
   <div class="links-grid" id="links-grid">
     {% for link in links %}
     {% set domain = link.url | replace('https://', '') | replace('http://', '') | split('/') | first %}
-    <a href="{{ link.url }}" class="link-card" target="_blank" rel="noopener noreferrer" title="{{ link.name }}">
-      <img src="https://{{ domain }}/favicon.ico" alt="" class="link-icon" width="32" height="32" loading="lazy" onerror="if(this.dataset.retry){this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23e5e7eb%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-size=%2214%22 font-weight=%22500%22 fill=%22%236b7280%22>{{ link.name | first }}</text></svg>'}else{this.dataset.retry='1';this.src='https://api.iowen.cn/favicon/{{ domain }}.png'}">
+      <a href="{{ link.url }}" class="link-card" target="_blank" rel="noopener noreferrer" title="{{ link.name }}">
+      <img src="https://www.google.com/s2/favicons?domain={{ domain }}&sz=32" alt="" class="link-icon" width="32" height="32" loading="lazy" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23e5e7eb%22/><text x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-size=%2214%22 font-weight=%22500%22 fill=%22%236b7280%22>{{ link.name | first }}</text></svg>'">
       <span class="link-name">{{ link.name }}</span>
     </a>
     {% endfor %}

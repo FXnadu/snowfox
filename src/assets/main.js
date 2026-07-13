@@ -225,10 +225,14 @@
       if (page < 0) page = totalPages - 1;
       if (page >= totalPages) page = 0;
       currentPage = page;
+      var visibleCount = 0;
       cards.forEach(function (card, i) {
         const pageIndex = Math.floor(i / PER_PAGE);
-        card.classList.toggle("hidden", pageIndex !== page);
+        const visible = pageIndex === page;
+        card.classList.toggle("hidden", !visible);
+        if (visible) visibleCount++;
       });
+      grid.classList.toggle("links-grid--sparse", visibleCount < PER_PAGE);
       const dots = pagination.querySelectorAll(".pagination-dot");
       dots.forEach(function (dot, i) {
         dot.classList.toggle("active", i === page);

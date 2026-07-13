@@ -10,6 +10,14 @@ module.exports = function (eleventyConfig) {
     return str.split(separator);
   });
 
+  eleventyConfig.addFilter("faviconDomain", function (url) {
+    if (!url) return "";
+    return url
+      .replace(/^https?:\/\//, "")
+      .replace(/\/.*$/, "")
+      .replace(/^(www\.|m\.)/, "");
+  });
+
   // 全局数据：壁纸文件列表（构建时扫描）
   eleventyConfig.addGlobalData("wallpapers", () => {
     const dir = path.join(__dirname, "src/assets/wallpapers");
